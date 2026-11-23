@@ -12,7 +12,7 @@
         <div class="container mx-auto">
 
                     <!-- ==========small phone========== -->
-            <div class="w-full   lg:hidden flex flex-wrap md:justify-between  ">
+            <div class="w-full   lg:hidden flex flex-wrap md:justify-between   ">
 
                 <div class="w-full flex justify-center text-sm text-gray  md:w-1/4 ">
                     <p>Welcome to Educate HTML Template</p>
@@ -41,7 +41,7 @@
             </div>
             
                 <!-- ==============laptop========================== -->
-            <div class="w-full text-black  hidden lg:flex justify-around items-center">
+            <div class="w-full text-black  hidden lg:flex justify-between items-center xl:justify-between xl:px-27">
 
 
                 <!-- =================top part========================== -->
@@ -66,5 +66,81 @@
             </div>
         </div>
     </div>
+
+    <header class="w-full  bg-white  border-b  p-4 ">
+
+        <div class="container mx-auto">
+
+            <!-- =====================small phone================ -->
+            <div 
+            class="w-full flex justify-between items-center lg:hidden py-4">
+
+                <!-- =================logo============================= -->
+                <div>
+                    <figure>
+                        <a href=""><img class="w-40" src="assets/images/logo.png" alt=""></a>
+                    </figure>
+                </div>
+
+                <!-- ====================btn and list==================== -->
+                <div class="flex gap-3 items-center">
+                    <a class="flex justify-center items-center w-8 h-8 rounded-full bg-a text-white text-sm" href=""><i class="bi bi-search duration-200 hover:text-amber-400"></i></a>
+                    <i class="bi bi-list text-4xl text-amber-400"></i>
+                </div>
+
+            </div>
+
+            <!-- ===========================laptop==================== -->
+            <div 
+            class="w-full hidden lg:flex justify-center items-center lg:justify-between  xl:justify-around gap-35 py-5 lg:gap-0">
+                <!-- ================logo=================== -->
+                <figure>
+                    <a href=""><img  class="w-50" src="assets/images/logo.png" alt=""></a>
+                </figure>
+
+                <!-- =================menu==================== -->
+                <ul class=" text-lg capitalize flex  gap-15">
+                    <li class="duration-300 hover:text-amber-400">home</li>
+                    <li class="duration-300 hover:text-amber-400">courses</li>
+                    <li class="duration-300 hover:text-amber-400">about</li>
+                    <li class="duration-300 hover:text-amber-400">team</li>
+                    <li class="duration-300 hover:text-amber-400">blog</li>
+                    <li class="duration-300 hover:text-amber-400">contact</li>
+                </ul>
+
+                <!-- ==============button============== -->
+                <a class="flex justify-center items-center w-8 h-8 rounded-full bg-a text-white text-sm" href=""><i class="bi bi-search"></i></a>
+            </div>
+        </div>
+    </header>
+    <!-- ===========================Hero-section================== -->
+
+    <section class="w-full min-h-100  ">
+
+        <div class="container mx-auto relative flex justify-center">
+
+            <figure class="w-full ">
+                <img src="assets/images/1.jpg" alt="" class="w-full object-cover">
+            </figure>
+
+            <h1 class="absolute top-42 text-5xl text-white font-bold mb-20 ">EDUCATE HTML TEMPLATES</h1>
+            <span 
+                class="absolute flex items-center text-xl text-s mt-60 ">sit amet consectetur adipisicing elit. Sapiente obcaecati aperiam cupiditate possimus
+        </span>
+
+            <div 
+            class="w-130 h-45 absolute top-40  mt-25 flex ">
+
+                <span 
+                class="flex w-40 h-15 rounded-xs  mt-17 ml-33 bg-s2 uppercase items-center justify-center text-bg hover:bg-black cursor-pointer "> Start A Course
+            </span>
+
+                <span 
+                    class="flex w-37 h-10 border-2  mt-17 ml-2 border-bg uppercase justify-center items-center text-bg hover:bg-hover2 rounded-xs hover:border-0">Take A tour
+                </span>
+            </div>
+        </div>
+    </section>
+
 </body>
 </html>
